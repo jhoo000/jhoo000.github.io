@@ -8,9 +8,10 @@
 ## 파일 구성
 
 ```
-index.html              살림팁 모음 인덱스
-tips/001-mold.html      창틀 실리콘 곰팡이 제거법
-assets/style.css        공용 모바일 스타일 (모든 팁 페이지가 같이 씀)
+index.html                          살림팁 모음 인덱스
+tips/001-mold.html                  창틀 실리콘 곰팡이 제거법
+assets/style.css                    공용 모바일 스타일 (모든 팁 페이지가 같이 씀)
+assets/tips/001-mold-cover.png      팁 001 대표 이미지 (인스타 캐러셀 1장)
 ```
 
 ## 쿠팡 파트너스 링크 교체 (10초)
@@ -20,9 +21,9 @@ assets/style.css        공용 모바일 스타일 (모든 팁 페이지가 같�
 ```js
 window.TIP_CONFIG = {
   productUrl:   "https://link.coupang.com/a/여기에링크",  // ← 여기만!
-  productName:  "실리콘 곰팡이 제거제",
-  productPrice: "12,900원",        // 선택
-  heroImage:    "../assets/001-mold.jpg"  // 선택: 대표 이미지
+  productName:  "청정세상 붓으로 바르는 곰팡이 제거제 (붓포함), 500g, 1개",
+  productPrice: "14,900원",        // 선택
+  heroImage:    "../assets/tips/001-mold-cover.png"  // 선택: 대표 이미지
 };
 ```
 
