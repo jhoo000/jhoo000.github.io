@@ -64,6 +64,7 @@ body{
 .hero__frame--post{aspect-ratio:4/5}
 .hero__img{width:100%;height:100%;object-fit:cover;display:block}
 .hero__img[hidden]{display:none}
+.hero__ph[hidden]{display:none}
 .hero__ph{
   position:absolute;inset:0;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
