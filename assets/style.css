@@ -125,6 +125,17 @@ body{
 .ings .tag.hot{background:var(--hot-bg);color:var(--hot-ink)}
 .ings .what{margin-left:auto;font-size:12px;font-weight:500;color:var(--muted);white-space:nowrap}
 
+/* ✨ 핵심 재료 숨김 행 (클릭 시 쿠팡 파트너스 링크) */
+.ings li.ings-secret{padding:0;background:#FFF9E1;border:1.5px solid #F1C64B;display:block}
+.ings-secret__link{
+  display:flex;align-items:center;gap:8px;
+  padding:11px 13px;border-radius:11px;
+  color:#1E1B16;font-size:15px;font-weight:800;letter-spacing:-.02em;
+  text-decoration:none;
+}
+.ings-secret__arrow{margin-left:auto;font-size:17px;font-weight:800;line-height:1;color:#9A6B00}
+.ings-secret__link:active{transform:translateY(1px)}
+
 /* 핵심 재료 구매 카드 */
 .buy-card{
   margin-top:12px;
